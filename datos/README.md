@@ -10,3 +10,11 @@
 El pedido está incompleto a propósito: descubrí qué falta decidir.
 
 Probar a mano: `python liga.py`
+
+## Tabla de posiciones
+
+- `posiciones(base)` ejecuta `sql/posiciones.sql` y devuelve `list[dict]`.
+- Puntos: 3 por victoria, 1 por empate; orden por puntos, diferencia, goles a favor y nombre.
+- Los partidos con goles vacíos no cuentan.
+
+Probar: `python -m pytest -m "not e2e"`, `python -m pytest -m e2e` y `python liga.py`.
