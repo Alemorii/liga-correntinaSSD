@@ -19,3 +19,8 @@
 - Pedí cubrir el 0-0 jugado, que es el caso que se confunde con un partido sin jugar (`NULL`).
 - El agente tocó `datos/README.md`, que no estaba en la spec (solo agregó una sección al final).
 - Los estándares que escribí fueron (CTE, `ORDER BY` determinista, constantes de puntos, datos propios en los tests) 
+- Verifiqué con `git diff` que el agente no modificó ningún test existente.
+
+
+- El revisor no marcó que el E2E nuevo se llama `test_hu1_...` y mi estándar pide el ID del criterio en el nombre, o sea `test_ca7_...`.
+- Ese mismo E2E busca en lo que imprime `liga.py` la línea exacta "Tabla de posiciones". Si cambia ese título, el test falla aunque el orden de los equipos esté bien. 
